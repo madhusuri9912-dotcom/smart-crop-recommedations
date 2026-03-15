@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Crop Recommendation</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="recommend-bg">
+
+<header>
+
+<h2>🌾 Smart Crop Recommendation System</h2>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="recommend.html">Crop Recommendation</a>
+</nav>
+
+</header>
+
+<section class="form-section">
+
+<h2>Enter Land Details</h2>
+
+<label>Soil Type</label>
+
+<select id="soil">
+
+<option>Alluvial Soil</option>
+<option>Black Soil</option>
+<option>Red Soil</option>
+<option>Laterite Soil</option>
+
+</select>
+
+<label>Season</label>
+
+<select id="season">
+
+<option>Kharif</option>
+<option>Rabi</option>
+<option>Zaid</option>
+
+</select>
+
+<label>Topography</label>
+
+<select id="topography">
+
+<option>Plains</option>
+<option>Hills</option>
+<option>Plateau</option>
+
+</select>
+
+<button class="recommend-btn" onclick="recommendCrop()">
+
+Recommend Crop
+
+</button>
+
+<div id="result"></div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Smart Crop Recommendation Portal</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

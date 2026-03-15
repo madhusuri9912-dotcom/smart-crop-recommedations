@@ -1,0 +1,144 @@
+body{
+
+font-family: Arial;
+margin:0;
+background:#f1f8e9;
+
+}
+
+/* Header */
+
+header{
+
+background:#1b5e20;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+nav a{
+
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+/* Hero section */
+
+.hero{
+
+background:url("https://tse1.mm.bing.net/th/id/OIP.ZZnXS_yrs2hqkhoBnAQZGwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3.jpg");
+background-size:cover;
+background-position:center;
+height:400px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+.main-btn{
+
+padding:12px 25px;
+background:#4caf50;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+
+}
+
+/* Recommendation page background */
+
+.recommend-bg{
+
+background:url("https://wallpaperaccess.com/full/3543885.jpg");
+background-size:cover;
+background-position:center;
+min-height:100vh;
+
+}
+
+/* Form */
+
+.form-section{
+
+background:white;
+width:400px;
+margin:60px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+}
+
+.form-section h2{
+
+text-align:center;
+
+}
+
+label{
+
+display:block;
+margin-top:15px;
+
+}
+
+select{
+
+width:100%;
+padding:10px;
+margin-top:5px;
+
+}
+
+.recommend-btn{
+
+width:100%;
+margin-top:20px;
+padding:12px;
+background:#2e7d32;
+color:white;
+border:none;
+font-size:16px;
+cursor:pointer;
+
+}
+
+/* Result */
+
+#result{
+
+margin-top:20px;
+background:#e8f5e9;
+padding:15px;
+font-weight:bold;
+
+}
+
+/* Footer */
+
+footer{
+
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:15px;
+
+}
